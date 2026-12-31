@@ -1,0 +1,88 @@
+:root {
+     --brown:#6B4331;
+      --dark:#3B271E;
+     --accent:#8A5A44; --cream:#F7EDE0; --sand:#EFE2D3; --bg:#FFFBF5; }
+* {
+     box-sizing: border-box; }
+html {
+     scroll-behavior: smooth; }
+body {
+     margin:0; background:var(--bg); color:var(--dark); font:17px/1.7 Tajawal, sans-serif; }
+h1,h2,h3 {
+     font-family:'Baloo Bhaijaan 2', cursive; line-height:1.3; margin:0; }
+h1 {
+     font-size:clamp(44px,7vw,76px); }
+h2 {
+     font-size:36px; margin-bottom:28px; }
+h3 {
+     font-size:21px; }
+a {
+     color:inherit; text-decoration:none; }
+img {
+     display:block; max-width:100%; }
+.wrap {
+     width:100%; max-width:1168px; margin:0 auto; padding-inline:24px; }
+.block {
+     padding-block:72px; }
+.tint {
+     background:var(--cream); }
+.sand {
+     background:var(--sand); }
+.header {
+     display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center; gap:16px; padding-block:16px; }
+.logo {
+     width:72px; height:72px; border-radius:50%; }
+nav {
+     display:flex; flex-wrap:wrap; gap:28px; }
+nav a {
+     min-height:44px; display:inline-flex; align-items:center; }
+nav a:hover {
+     color:var(--brown); }
+.stitch {
+     height:14px; background:radial-gradient(circle at 50% 0,var(--brown) 9px,transparent 10px) 0 0/22px 14px repeat-x; }
+.split {
+     display:grid; grid-template-columns:repeat(auto-fit,minmax(min(300px,100%),1fr)); gap:48px; align-items:center; }
+.hero {
+     padding-block:104px; }
+.lead {
+     font-size:20px; }
+.btn {
+     display:inline-flex; align-items:center; justify-content:center; min-height:48px; padding:0 30px; border-radius:99px; border:2px solid var(--brown); background:var(--brown); color:#fff; font-weight:700; transition:opacity .2s; }
+.btn:hover {
+     opacity:.85; }
+.btn.outline {
+     background:transparent; color:var(--brown); padding:0 24px; }
+.btn.light {
+     background:var(--accent); border-color:var(--accent); }
+.arch, .square, .card img, .cat img {
+     width:100%; object-fit:cover; border-radius:24px; aspect-ratio:1; }
+.arch {
+     border-radius:240px 240px 24px 24px; }
+.grid {
+     display:grid; grid-template-columns:repeat(auto-fit,minmax(min(280px,100%),1fr)); gap:28px; }
+.products {
+     grid-template-columns:repeat(auto-fit,minmax(min(230px,100%),1fr)); }
+.cat {
+     text-align:center; }
+.cat img {
+     aspect-ratio:4/5; margin-bottom:12px; }
+.card {
+     display:flex; flex-direction:column; gap:10px; }
+.row {
+     display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center; gap:8px; }
+.steps {
+     list-style:none; margin:0; padding:0; }
+.steps li {
+     border-top:3px dashed var(--accent); padding-top:14px; }
+.faq {
+     max-width:848px; }
+details {
+     border-bottom:2px dashed var(--accent); padding:8px 0; }
+summary {
+     min-height:44px; font-size:20px; font-weight:700; cursor:pointer; }
+footer {
+     background:var(--dark); color:#fff; }
+.footer {
+     display:flex; flex-wrap:wrap; justify-content:space-between; align-items:center; gap:24px; padding-block:48px; }
+.footer strong {
+     font:800 26px 'Baloo Bhaijaan 2', cursive; }
